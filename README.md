@@ -1,5 +1,10 @@
 <div align="center">
-  <img src="assets/saiki-psychic-banner.png" width="100%" alt="Saiki K inspired psychic cyberpunk banner" />
+  <img
+    src="./wide_stylized_anime_cyber_aesthetic_illustration.png"
+    width="100%"
+    alt="Saiki K cyberpunk banner"
+  />
+</div>
   <br/>
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=750&color=63D8CF&center=true&vCenter=true&width=820&lines=PSI+SYSTEM%3A+ONLINE;Software+Engineering+Student+%40+AITU;Thinking+in+algorithms.+Building+in+code.;Yare+yare...+another+project+to+ship." alt="Typing introduction" />
   <br/>
