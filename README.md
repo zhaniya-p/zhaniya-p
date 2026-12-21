@@ -128,11 +128,11 @@ Exploring mobile development, game systems, computer graphics, and interactive e
 ## `04 / GITHUB TELEPATHY`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zhaniya-p&show_icons=true&hide_border=true&bg_color=111528&title_color=FF63B8&icon_color=63D8CF&text_color=E9E7F5" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhaniya-p&layout=compact&hide_border=true&bg_color=111528&title_color=8A79FF&text_color=E9E7F5" alt="Most used languages" />
-</p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=zhaniya-p&bg_color=111528&color=63D8CF&line=FF63B8&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zhaniya-p&bg_color=111528&color=63D8CF&line=FF63B8&point=FFFFFF&area=true&hide_border=true"
+    alt="Contribution activity graph"
+  />
 </p>
 
 <div align="center">
