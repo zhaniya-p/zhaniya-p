@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="./wide_stylized_anime_cyber_aesthetic_illustration.png"
+    src="./saiki.jpg"
     width="100%"
     alt="Saiki K cyberpunk banner"
   />
